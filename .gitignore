@@ -1,0 +1,7 @@
+__pycache__/
+.venv
+.env
+*.csv
+reports/*.json
+reports/*.md
+!reports/.gitkeep
